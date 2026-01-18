@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nazrin! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Confetti Container -->
+    <div id="confetti-container"></div>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1 class="countdown-title">🎂 Birthday Countdown 🎂</h1>
+            <div id="countdown"></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="main-title">Surprise for <span class="highlight">Nazrin!</span></h1>
+                <p class="tagline">Wishing you the most amazing birthday filled with joy and laughter!</p>
+                
+                <!-- Birthday Message Button -->
+                <button class="surprise-btn" id="surpriseBtn">
+                    <i class="fas fa-gift"></i> Click for Birthday Surprise!
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Message (Hidden Initially) -->
+    <section class="message-section hidden" id="birthdayMessage">
+        <div class="container">
+            <div class="message-card">
+                <h2><i class="fas fa-heart"></i> Happy Birthday Nazrin! <i class="fas fa-heart"></i></h2>
+                <div class="message-content">
+                    <p class="message-text">
+                        Dear Nazrin,<br><br>
+                        On this special day, I want you to know how amazing you are! 
+                        May your birthday be filled with unforgettable moments, laughter, 
+                        and all the happiness you deserve. You're an incredible friend 
+                        and I'm so grateful to have you in my life!<br><br>
+                        Wishing you success, good health, and endless joy in the year ahead!<br><br>
+                        <span class="signature">With lots of love,<br>Your Friend</span>
+                    </p>
+                    <div class="photo-frame">
+                        <!-- Add your friend's photo here -->
+                        <div class="photo-placeholder">
+                            <i class="fas fa-user-circle"></i>
+                            <p>Add Nazrin's Photo Here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <h2>Birthday Memories</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">🎈</div>
+                <div class="gallery-item">🎁</div>
+                <div class="gallery-item">🎂</div>
+                <div class="gallery-item">🥳</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section class="wishes">
+        <div class="container">
+            <h2>Birthday Wishes</h2>
+            <div class="wishes-grid">
+                <div class="wish-card">
+                    <i class="fas fa-star"></i>
+                    <p>May all your dreams come true!</p>
+                </div>
+                <div class="wish-card">
+                    <i class="fas fa-cake-candles"></i>
+                    <p>Sweetest birthday ever!</p>
+                </div>
+                <div class="wish-card">
+                    <i class="fas fa-champagne-glasses"></i>
+                    <p>Cheers to another amazing year!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio Player -->
+    <audio id="birthdayAudio" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Made with <i class="fas fa-heart"></i> for Nazrin's Birthday</p>
+            <p class="domain-note">Visit: nazrinsurprice.in</p>
+            <div class="social-icons">
+                <button class="music-btn" id="musicBtn">
+                    <i class="fas fa-music"></i> Toggle Music
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
